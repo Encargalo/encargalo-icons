@@ -5,6 +5,10 @@ y el versionado es [SemVer](https://semver.org/lang/es/).
 
 ## [Sin publicar]
 
+### Añadido
+
+- 3 iconos nuevos (`outline`): `building-office`, `building-windows`, `house`.
+
 ## [1.10.1] - 2026-10-31
 
 ### Cambiado
