@@ -72,6 +72,7 @@ export type IconName =
   | "star"
   | "store"
   | "succes"
+  | "tag"
   | "tick-circle"
   | "ticket"
   | "trash"

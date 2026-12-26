@@ -5,6 +5,10 @@ y el versionado es [SemVer](https://semver.org/lang/es/).
 
 ## [Sin publicar]
 
+### Añadido
+
+- 1 icono nuevo (`outline`): `tag`.
+
 ## [1.11.0] - 2026-11-07
 
 ### Añadido

@@ -50,6 +50,7 @@
     "shiel-verified": { "aliases": ["ShieldCheck"], "tags": ["seguridad", "verificado", "protegido"] },
     "shop":          { "tags": ["negocio", "tienda", "comercio", "tab"] },
     "star":          { "tags": ["favorito", "valoración", "rating"] },
+    "tag":           { "tags": ["etiqueta", "precio", "descuento", "oferta"] },
     "tick-circle":   { "aliases": ["CheckCircle"], "tags": ["éxito", "confirmado", "ok"] },
     "trash":         { "tags": ["eliminar", "borrar", "basura"] },
     "user":          { "tags": ["perfil", "cuenta", "tab"] },

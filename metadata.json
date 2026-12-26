@@ -1,6 +1,6 @@
 {
   "version": "1.11.0",
-  "generatedAt": "2026-11-07",
+  "generatedAt": "2026-12-26",
   "defaults": {
     "size": 24,
     "strokeWidth": 1.75,
@@ -1084,6 +1084,23 @@
       ],
       "preview": {
         "solid": "<svg viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2C6.49 2 2 6.49 2 12C2 17.51 6.49 22 12 22C17.51 22 22 17.51 22 12C22 6.49 17.51 2 12 2ZM16.78 9.7L11.11 15.37C10.97 15.51 10.78 15.59 10.58 15.59C10.38 15.59 10.19 15.51 10.05 15.37L7.22 12.54C6.93 12.25 6.93 11.77 7.22 11.48C7.51 11.19 7.99 11.19 8.28 11.48L10.58 13.78L15.72 8.64C16.01 8.35 16.49 8.35 16.78 8.64C17.07 8.93 17.07 9.4 16.78 9.7Z\"/></svg>"
+      }
+    },
+    {
+      "name": "tag",
+      "component": "Tag",
+      "aliases": [],
+      "tags": [
+        "etiqueta",
+        "precio",
+        "descuento",
+        "oferta"
+      ],
+      "variants": [
+        "outline"
+      ],
+      "preview": {
+        "outline": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4.17 15.3L8.7 19.83C10.56 21.69 13.58 21.69 15.45 19.83L19.84 15.44C21.7 13.58 21.7 10.56 19.84 8.69L15.3 4.17C14.35 3.22 13.04 2.71 11.7 2.78L6.7 3.02C4.7 3.11 3.11 4.7 3.01 6.69L2.77 11.69C2.71 13.04 3.22 14.35 4.17 15.3Z\" stroke-linejoin=\"round\"/><path d=\"M9.5 12C10.88 12 12 10.88 12 9.5C12 8.12 10.88 7 9.5 7C8.12 7 7 8.12 7 9.5C7 10.88 8.12 12 9.5 12Z\"/></svg>"
       }
     },
     {
