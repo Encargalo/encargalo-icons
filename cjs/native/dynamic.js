@@ -2,7 +2,7 @@
 const _react = require('react')
 const { createElement } = _react
 const ___index_js = require('./index.js')
-const { Account, Add, AlertCircle, ArrowLeft, ArrowRight, ArrowTransfer, Bag, BagTimer, Bell2, Box, BuildingOffice, BuildingWindows, Call, Car, Card, CardTick, ChevronDown, ChevronLeft, ChevronRight, Clock, CloseCircle, Coffee, Coin, Copy, Danger, DocumentLike, DocumentText, DocumentUpload, EmptyWallet, Error, Eye, EyeLine, EyeSlash, Flash, GalleryAdd, Headphone, Helmet, Home, House, InfoCircle, Instagram, Location, LocationSlash, Lock, Logout, Map, Messages, Minus, Mobile, MoneyRecive, MoneySend, Moneys, Motorbiker, Paperclip, PauseCircle, PersonalCard, Printer, Receipt, ScanBarcode, Search, Setting, ShielVerified, Shop, ShoppingBagPlain, ShoppingCart, Shuffle, Star, Store, Succes, Tag, TickCircle, Ticket, Trash, User, UserCard, UserRemove, UserSquare, Warning } = ___index_js
+const { Account, Add, AlertCircle, ArrowLeft, ArrowRight, ArrowTransfer, Bag, BagTimer, Bell2, Box, BuildingOffice, BuildingWindows, Call, Car, Card, CardTick, ChevronDown, ChevronLeft, ChevronRight, Clock, CloseCircle, Coffee, Coin, Copy, Danger, Diagram, DocumentLike, DocumentText, DocumentUpload, EmptyWallet, Error, Eye, EyeLine, EyeSlash, Flash, GalleryAdd, Headphone, Helmet, Home, House, InfoCircle, Instagram, Location, LocationSlash, Lock, Logout, Map, Messages, Minus, Mobile, MoneyRecive, MoneySend, Moneys, Motorbiker, Paperclip, PauseCircle, PersonalCard, Printer, Receipt, ScanBarcode, Search, Setting, ShielVerified, Shop, ShoppingBagPlain, ShoppingCart, Shuffle, Star, Store, Succes, Tag, TickCircle, Ticket, Trash, User, UserCard, UserRemove, UserSquare, Warning } = ___index_js
 const iconRegistry = {
   "account": Account,
   "add": Add,
@@ -29,6 +29,7 @@ const iconRegistry = {
   "coin": Coin,
   "copy": Copy,
   "danger": Danger,
+  "diagram": Diagram,
   "document-like": DocumentLike,
   "document-text": DocumentText,
   "document-upload": DocumentUpload,
@@ -110,6 +111,7 @@ const iconNames = [
   "coin",
   "copy",
   "danger",
+  "diagram",
   "document-like",
   "document-text",
   "document-upload",

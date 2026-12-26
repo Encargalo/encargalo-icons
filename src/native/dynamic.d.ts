@@ -28,6 +28,7 @@ export type IconName =
   | "coin"
   | "copy"
   | "danger"
+  | "diagram"
   | "document-like"
   | "document-text"
   | "document-upload"

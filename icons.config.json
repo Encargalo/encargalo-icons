@@ -27,6 +27,7 @@
     "close-circle":  { "aliases": ["XCircle"], "tags": ["cerrar", "cancelar", "error"] },
     "coin":          { "tags": ["moneda", "efectivo", "pago", "dinero"] },
     "danger":        { "aliases": ["AlertTriangle"], "tags": ["alerta", "advertencia", "error"] },
+    "diagram":       { "tags": ["gráfico", "diagrama", "estadística", "tendencia", "crecimiento"] },
     "document-like": { "aliases": ["Terms"], "tags": ["términos", "condiciones", "documento"] },
     "document-text": { "tags": ["documento", "texto", "archivo", "pedido"] },
     "eye":           { "tags": ["ver", "mostrar", "contraseña"] },
