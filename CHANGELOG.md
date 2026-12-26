@@ -5,6 +5,8 @@ y el versionado es [SemVer](https://semver.org/lang/es/).
 
 ## [Sin publicar]
 
+## [1.13.0] - 2026-12-26
+
 ### Añadido
 
 - 1 icono nuevo (`outline`): `diagram`.
